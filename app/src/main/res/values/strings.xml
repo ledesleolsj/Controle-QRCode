@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">My Application</string>
+
+    <string name="ler_qrcode">Ler QR Code</string>
+    <string name="cadastro">Cadastro</string>
+    <string name="retirar">Retirar</string>
+    <string name="gerar_qrcode">Gerar QR Code</string>
+    <string name="mostrar_senha">Mostrar senha</string>
+    <string name="faca_cadastro">Faça o seu cadastro aqui</string>
+    <string name="escolher_tela">Escolha opção desejada</string>
+    <string name="numero_qrcode">Digite o patrimonio para gerar o QRCode</string>
+    <string name="confirmar_Retirada">Confirmar Retirada</string>
+    <string name="confirmar_Entrega">Confirmar Entrega</string>
+    <string name="confirmar_Cadastro">Confirmar Cadastro</string>
+    <string name="acessar">Acessar</string>
+    <string name="sair">Sair</string>
+    <string name="entrega">Entrega de equipamentos</string>
+    <string name="login">Login</string>
+    <string name="hint_matricula">Matrícula do usuário</string>
+    <string name="hint_nome">Nome do usuário</string>
+    <string name="hint_curso">Curso ministrado</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_senha">Senha</string>
+    <string name="hint_equipamento">Equipamento</string>
+    <string name="hint_patrimonio">Patrimônio</string>
+    <string name="hint_hora_retirada">Horário da Retirada</string>
+    <string name="hint_hora_entrega">Horário da Entrega</string>
+
+</resources>

@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "668875102570",
+    "project_id": "fateczs",
+    "storage_bucket": "fateczs.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:668875102570:android:c71d088d86fe0c39022d13",
+        "android_client_info": {
+          "package_name": "com.ledsleo.myapplication"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "668875102570-j7mble4u7vt9hq587arrliivlj9grc4a.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.ledsleo.myapplication",
+            "certificate_hash": "9dacc8edb04a76621a29793fe13fdb2f6750026a"
+          }
+        },
+        {
+          "client_id": "668875102570-0st14s46ojfet8042o899e26gmettv0a.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDYHbG43-WDxwEwdx-GyJ8jnSzNZlsVwbk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "668875102570-0st14s46ojfet8042o899e26gmettv0a.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
